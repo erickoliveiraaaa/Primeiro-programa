@@ -1,2 +1,2 @@
 # Primeiro-programa
-meu primeiro programa em phyton
+UC Programação de Aplicativos
